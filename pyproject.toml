@@ -46,6 +46,8 @@ Issues = "https://github.com/Wisen-IT-Solutions-Pvt-Ltd/wisen-heatmapguard/issue
 "Python Corporate Training" = "https://pythontrainingcourses.com/corporate-python-training/"
 "Python Online Training" = "https://pythontrainingcourses.com/python-training/"
 "Python Full Stack Course" = "https://www.javascripttrainingcourses.com/full-stack/python-full-stack-course/"
+"Matplotlib Course" = "https://pythontrainingcourses.com/data-visualization/matplotlib-training/"
+"Seaborn Course" = "https://pythontrainingcourses.com/data-visualization/seaborn-training/"
 
 [project.optional-dependencies]
 seaborn = ["seaborn>=0.12"]

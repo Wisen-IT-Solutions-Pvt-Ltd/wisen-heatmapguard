@@ -529,6 +529,10 @@ We also teach Python in our
 [Corporate Python Training](https://pythontrainingcourses.com/corporate-python-training/),
 [Python Online Training](https://pythontrainingcourses.com/python-training/) and
 [Python Full Stack Developer Course](https://www.javascripttrainingcourses.com/full-stack/python-full-stack-course/).
+For the plotting libraries this package checks, see our
+[Matplotlib Course](https://pythontrainingcourses.com/data-visualization/matplotlib-training/ "Matplotlib Course")
+and
+[Seaborn Course](https://pythontrainingcourses.com/data-visualization/seaborn-training/ "Seaborn Course").
 
 ## Support
 

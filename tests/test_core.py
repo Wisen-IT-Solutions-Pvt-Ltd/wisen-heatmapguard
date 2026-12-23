@@ -18,7 +18,7 @@ from wisen_heatmapguard import (
 
 
 def test_public_api():
-    assert hg.__version__ == "0.1.0"
+    assert hg.__version__ == "0.1.1"
     for name in hg.__all__:
         assert hasattr(hg, name)
 

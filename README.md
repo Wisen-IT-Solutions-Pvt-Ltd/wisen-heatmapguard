@@ -514,7 +514,7 @@ Remember that titles and labels end up in any JSON report you share.
 
 ## Supported versions
 
-Python 3.10 to 3.13 and Matplotlib 3.7 or later. Version 0.1.0 was tested locally with Python 3.13,
+Python 3.10 to 3.13 and Matplotlib 3.7 or later. Version 0.1.1 was tested locally with Python 3.13,
 Matplotlib 3.11 and Seaborn 0.13. CI runs Python 3.10 to 3.13 and the oldest supported Matplotlib.
 
 ## Who uses it

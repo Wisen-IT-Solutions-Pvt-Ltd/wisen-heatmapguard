@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 (2026-12-23)
+
+Documentation and package metadata only; no code changes.
+
+- README and PyPI project links now point to the Matplotlib and Seaborn courses.
+
 ## 0.1.0 (2026-12-22)
 
 First version.

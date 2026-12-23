@@ -1,0 +1,79 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wisen-heatmapguard"
+description = "Catch inconsistent heatmap color scales before they mislead."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Kannan Wisen (Kannan Subash)" },
+    { name = "Gym Prathap" },
+]
+maintainers = [{ name = "Wisen IT Solutions, Chennai, India", email = "info@wisenitsolutions.com" }]
+keywords = [
+    "heatmap", "matplotlib", "seaborn", "colormap", "colorbar", "normalization",
+    "vmin", "vmax", "data-visualization", "plotting", "diagnostics", "testing",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Framework :: Matplotlib",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Visualization",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+dependencies = ["matplotlib>=3.7"]
+dynamic = ["version"]
+
+[project.urls]
+Homepage = "https://pythontrainingcourses.com"
+Source = "https://github.com/Wisen-IT-Solutions-Pvt-Ltd/wisen-heatmapguard"
+Issues = "https://github.com/Wisen-IT-Solutions-Pvt-Ltd/wisen-heatmapguard/issues"
+"Python Corporate Training" = "https://pythontrainingcourses.com/corporate-python-training/"
+"Python Online Training" = "https://pythontrainingcourses.com/python-training/"
+"Python Full Stack Course" = "https://www.javascripttrainingcourses.com/full-stack/python-full-stack-course/"
+
+[project.optional-dependencies]
+seaborn = ["seaborn>=0.12"]
+test = ["pytest>=7", "pytest-cov"]
+dev = ["wisen-heatmapguard[test,seaborn]", "ruff", "build", "twine"]
+
+[tool.setuptools.dynamic]
+version = { attr = "wisen_heatmapguard.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+wisen_heatmapguard = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["error::DeprecationWarning:wisen_heatmapguard.*"]
+
+[tool.coverage.run]
+source = ["wisen_heatmapguard"]
+branch = true
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+extend-exclude = ["*.md"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["B905"]

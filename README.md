@@ -525,10 +525,6 @@ and
 [machine learning projects](https://projectcentersinchennai.co.in/ieee-domains/cse/machine-learning-projects-for-final-year/),
 where results are often shown as side-by-side heatmaps.
 
-We also teach Python in our
-[Corporate Python Training](https://pythontrainingcourses.com/corporate-python-training/),
-[Python Online Training](https://pythontrainingcourses.com/python-training/) and
-[Python Full Stack Developer Course](https://www.javascripttrainingcourses.com/full-stack/python-full-stack-course/).
 For the plotting libraries this package checks, see our
 [Matplotlib Course](https://pythontrainingcourses.com/data-visualization/matplotlib-training/ "Matplotlib Course")
 and
